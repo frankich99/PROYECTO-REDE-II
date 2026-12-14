@@ -4,6 +4,7 @@
 **Universidad:** Universidad Nacional de San Antonio Abad del Cusco (UNSAAC)
 **Escuela:** Ingeniería Informática y de Sistemas
 **Docente:** Manuel Aurelio Peñaloza Figueroa
+**Equipo:** GRUPO 5
 
 ## Descripción
 
@@ -34,11 +35,10 @@ Detalle completo en [`REQUERIMIENTOS/`](REQUERIMIENTOS/Proyecto%2008-Servicio%20
 
 | N.° | Código | Apellidos y Nombres |
 |:---:|:------:|---------------------|
-| 1 | 133962 | APELLIDOS Y NOMBRES |
-| 2 | — | Integrante 2 |
-| 3 | — | Integrante 3 |
-| 4 | — | Integrante 4 |
-| 5 | — | Integrante 5 |
+| 1 | 133962 | Choquenaira Quispe, Noe Franklin |
+| 2 | 120893 | Porroa Sivana, Yeni Ruth |
+| 3 | 164257 | Quispe Rimachi, Romario |
+| 4 | 103179 | Yaranga Achahui, Aldo |
 
 ## Estructura del repositorio
 

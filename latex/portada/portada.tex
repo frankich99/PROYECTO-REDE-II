@@ -1,64 +1,50 @@
 % ============================================================
-%  PORTADA
+%  PORTADA  (estilo formal UNSAAC)
 % ============================================================
 \begin{titlepage}
 \thispagestyle{empty}
 \centering
-\setstretch{1.1}
 
+{\large\bfseries \MakeUppercase{\universidad}\par}
+\vspace{0.55cm}
+{\bfseries \MakeUppercase{\facultad}\par}
+\vspace{0.45cm}
+{\bfseries \MakeUppercase{\escuela}\par}
+
+\vspace{0.9cm}
 \IfFileExists{img/logos/logo-unsaac.png}{%
-  \includegraphics[height=3cm]{logo-unsaac.png}\par\vspace{0.2cm}}{\vspace{3cm}}
+  \includegraphics[height=5.6cm]{logo-unsaac.png}\par}{\vspace{5.6cm}}
 
-{\color{azulunsaac}\bfseries\Large \MakeUppercase{\universidad}\par}
+\vspace{0.9cm}
+{\bfseries \MakeUppercase{\tipoinforme}\par}
+\vspace{0.6cm}
+\rule{\linewidth}{0.8pt}\par
+\vspace{0.35cm}
+{\large\bfseries \MakeUppercase{\titulo}\par}
 \vspace{0.15cm}
-{\large \facultad\par}
-\vspace{0.1cm}
-{\large\bfseries \escuela\par}
+{\small\itshape \subtitulo\par}
+\vspace{0.2cm}
+\rule{\linewidth}{0.8pt}\par
 
-\vspace{0.3cm}
-{\color{azulunsaac}\rule{\textwidth}{1.2pt}}\par
-\vspace{0.5cm}
-
-{\Large\bfseries INFORME DE PROYECTO\par}
-\vspace{0.5cm}
-{\large \nroproyecto\par}
-\vspace{0.3cm}
-{\color{azulunsaac}\LARGE\bfseries \titulo\par}
-
-\vspace{0.5cm}
-{\color{azulunsaac}\rule{\textwidth}{1.2pt}}\par
-\vspace{0.5cm}
-
-% --- Datos del curso y docente ---
-\renewcommand{\arraystretch}{1.3}
-\begin{tabular}{>{\bfseries}r@{\hspace{0.5em}}c@{\hspace{0.5em}}l}
-  Curso    & : & \curso \\
-  Código   & : & \codcurso \\
-  Semestre & : & \semestre \\
-  Docente  & : & \docente \\
-\end{tabular}
-
-\vspace{0.5cm}
-{\large\bfseries INTEGRANTES\par}
-\vspace{0.3cm}
-
-\renewcommand{\arraystretch}{1.25}
-\setlength{\tabcolsep}{10pt}
-\begin{tabular}{@{}c c l@{}}
-  \toprule
-  \rowcolor{azulunsaac}\color{white}\bfseries N.° &
-  \color{white}\bfseries Código &
-  \color{white}\bfseries \makebox[7.5cm][l]{Apellidos y Nombres} \\
-  \midrule
-  1 & \codigoI   & \integranteI   \\
-  2 & \codigoII  & \integranteII  \\
-  3 & \codigoIII & \integranteIII \\
-  4 & \codigoIV  & \integranteIV  \\
-  5 & \codigoV   & \integranteV   \\
-  \bottomrule
-\end{tabular}
+\vspace{1.3cm}
+\begin{minipage}{0.9\linewidth}
+  \raggedright
+  \setlength{\parskip}{0.3cm}
+  \textbf{Asignatura:} \MakeUppercase{\curso} (\codcurso)\par
+  \textbf{Docente:} \docente\par
+  \textbf{Equipo:} \equipo \hfill \textbf{Semestre:} \semestre\par
+  \textbf{Integrantes:}\par
+  \vspace{-0.2cm}
+  \begin{itemize}[leftmargin=1cm, itemsep=0.05cm, topsep=0pt]
+    \item \integranteI   \hfill \codigoI
+    \item \integranteII  \hfill \codigoII
+    \item \integranteIII \hfill \codigoIII
+    \item \integranteIV  \hfill \codigoIV
+  \end{itemize}
+\end{minipage}
 
 \vfill
-{\large \lugarfecha\par}
-\vspace{-0.5cm}
+{\bfseries \lugar\par}
+\vspace{0.25cm}
+{\bfseries \anio\par}
 \end{titlepage}
