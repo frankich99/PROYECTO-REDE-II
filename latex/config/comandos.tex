@@ -1,0 +1,64 @@
+% ============================================================
+%  COMANDOS Y ESTILOS PERSONALIZADOS
+% ============================================================
+\definecolor{azulunsaac}{RGB}{0,51,102}
+\definecolor{grisclaro}{RGB}{242,242,242}
+\definecolor{codigofondo}{RGB}{248,248,248}
+\definecolor{codigocomentario}{RGB}{0,128,0}
+\definecolor{codigollave}{RGB}{0,0,160}
+\definecolor{codigocadena}{RGB}{163,21,21}
+
+% --- Captura / figura:  \captura[ancho]{archivo}{leyenda}{etiqueta} ---
+%   Ejemplo: \captura{xmpp-login}{Inicio de sesión en el cliente}{fig:login}
+%   (busca el archivo en img/capturas/, sin necesidad de poner la ruta)
+\newcommand{\captura}[4][0.9\textwidth]{%
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=#1]{#2}
+    \caption{#3}
+    \label{#4}
+  \end{figure}
+}
+
+% --- Tabla con cabecera coloreada: \cabeceratabla{Col1 & Col2 & Col3} ---
+\newcommand{\cabeceratabla}[1]{%
+  \rowcolor{azulunsaac}\color{white}\bfseries #1 \\}
+
+% --- Encabezados / pies de página (páginas con contenido) ---
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\titulocorto}
+\fancyhead[R]{\small\codcurso\ -- \semestre}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% --- Estilos de código (listings) ---
+\lstdefinestyle{base}{
+  backgroundcolor=\color{codigofondo},
+  basicstyle=\ttfamily\footnotesize,
+  breaklines=true,
+  breakatwhitespace=false,
+  frame=single,
+  rulecolor=\color{black!25},
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  tabsize=2,
+  showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
+  captionpos=b,
+  xleftmargin=1.5em,
+  framexleftmargin=1.5em,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1 {ñ}{{\~n}}1
+           {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1 {Ñ}{{\~N}}1
+}
+\lstdefinestyle{bash}{style=base,
+  language=bash, commentstyle=\color{codigocomentario}, stringstyle=\color{codigocadena}}
+\lstdefinestyle{xml}{style=base,
+  language=XML, commentstyle=\color{codigocomentario}, stringstyle=\color{codigocadena},
+  keywordstyle=\color{codigollave}}
+\lstdefinestyle{config}{style=base,
+  commentstyle=\color{codigocomentario}, stringstyle=\color{codigocadena},
+  morecomment=[l]{\#}, morecomment=[l]{--}, morecomment=[l]{;}}
+\lstset{style=base}
