@@ -30,7 +30,7 @@ Detalle completo en [`REQUERIMIENTOS/`](REQUERIMIENTOS/Proyecto%2008-Servicio%20
 - Instaladores.
 - Archivos de configuración.
 
-## Integrantes
+## Presentado por
 
 | N.° | Código | Apellidos y Nombres |
 |:---:|:------:|---------------------|
